@@ -1,1 +1,0 @@
-# langgraph-smart-study
